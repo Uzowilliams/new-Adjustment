@@ -1,1 +1,1 @@
-# tindog Adjusted
+# Tindog Adjusted
